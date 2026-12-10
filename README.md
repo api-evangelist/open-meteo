@@ -72,7 +72,7 @@ Open-Meteo is an open-source weather API that provides free global weather forec
 
 Everything profiled for Open-Meteo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/open-meteo/](https://apis.io/providers/open-meteo/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (11)
 
 - [Geocoding API](https://apis.io/apis/open-meteo/geocoding-api/) — Converts place names and city searches into geographic coordinates and returns metadata such as country, timezone, population, and elevation to facilitate…
 - [Open-Meteo Air Quality APIs API](https://apis.io/apis/open-meteo/open-meteo-air-quality-apis-api/) — The Air Quality APIs API from Open-Meteo — 1 operation(s) for air quality apis.
@@ -84,6 +84,7 @@ Everything profiled for Open-Meteo is published on APIs.io rather than in this r
 - [Open-Meteo Marine Weather APIs API](https://apis.io/apis/open-meteo/open-meteo-marine-weather-apis-api/) — The Marine Weather APIs API from Open-Meteo — 1 operation(s) for marine weather apis.
 - [Open-Meteo Seasonal Forecast APIs API](https://apis.io/apis/open-meteo/open-meteo-seasonal-forecast-apis-api/) — The Seasonal Forecast APIs API from Open-Meteo — 1 operation(s) for seasonal forecast apis.
 - [Open-Meteo Weather Forecast APIs API](https://apis.io/apis/open-meteo/open-meteo-weather-forecast-apis-api/) — The Weather Forecast APIs API from Open-Meteo — 1 operation(s) for weather forecast apis.
+- [Open-Meteo Search API](https://apis.io/apis/open-meteo/open-meteo-search-api/) — The Search API from Open-Meteo, for search.
 
 ### Published properties
 
@@ -93,7 +94,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Open Meteo Agentic Access](https://apis.io/agentic-access/open-meteo/open-meteo-agentic-access/)
+- [Open-Meteo Agentic Access](https://apis.io/agentic-access/open-meteo/open-meteo-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -119,10 +120,10 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Open Meteo Air Quality Example](https://apis.io/examples/open-meteo/open-meteo-air-quality-example/)
-- [Open Meteo Elevation Example](https://apis.io/examples/open-meteo/open-meteo-elevation-example/)
-- [Open Meteo Geocoding Example](https://apis.io/examples/open-meteo/open-meteo-geocoding-example/)
-- [Open Meteo Weather Forecast Example](https://apis.io/examples/open-meteo/open-meteo-weather-forecast-example/)
+- [Open-Meteo Air Quality Example](https://apis.io/examples/open-meteo/open-meteo-air-quality-example/)
+- [Open-Meteo Elevation Example](https://apis.io/examples/open-meteo/open-meteo-elevation-example/)
+- [Open-Meteo Geocoding Example](https://apis.io/examples/open-meteo/open-meteo-geocoding-example/)
+- [Open-Meteo Weather Forecast Example](https://apis.io/examples/open-meteo/open-meteo-weather-forecast-example/)
 
 #### Collections (9)
 
@@ -138,35 +139,50 @@ Postman and Open Collection request collections.
 - [Open-Meteo Air Quality Air Quality APIs Seasonal Forecast APIs API](https://apis.io/collections/open-meteo/open-open-meteo-seasonal-forecast-apis-api/)
 - [Open-Meteo Air Quality Air Quality APIs Weather Forecast APIs API](https://apis.io/collections/open-meteo/open-open-meteo-weather-forecast-apis-api/)
 
-#### Governance rules (1)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Open-Meteo Air Quality Apis Api Phrasing Overlay](https://apis.io/overlays/open-meteo/open-meteo-air-quality-apis-api-phrasing-overlay/)
+- [Open-Meteo Climate Change Apis Api Phrasing Overlay](https://apis.io/overlays/open-meteo/open-meteo-climate-change-apis-api-phrasing-overlay/)
+- [Open-Meteo Elevation Api Api Phrasing Overlay](https://apis.io/overlays/open-meteo/open-meteo-elevation-api-api-phrasing-overlay/)
+- [Open-Meteo Ensemble Forecast Apis Api Phrasing Overlay](https://apis.io/overlays/open-meteo/open-meteo-ensemble-forecast-apis-api-phrasing-overlay/)
+- [Open-Meteo Flood Apis Api Phrasing Overlay](https://apis.io/overlays/open-meteo/open-meteo-flood-apis-api-phrasing-overlay/)
+- [Open-Meteo Historical Weather Apis Api Phrasing Overlay](https://apis.io/overlays/open-meteo/open-meteo-historical-weather-apis-api-phrasing-overlay/)
+- [Open-Meteo Marine Weather Apis Api Phrasing Overlay](https://apis.io/overlays/open-meteo/open-meteo-marine-weather-apis-api-phrasing-overlay/)
+- [Open-Meteo Seasonal Forecast Apis Api Phrasing Overlay](https://apis.io/overlays/open-meteo/open-meteo-seasonal-forecast-apis-api-phrasing-overlay/)
+- [Open-Meteo Weather Forecast Apis Api Phrasing Overlay](https://apis.io/overlays/open-meteo/open-meteo-weather-forecast-apis-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Open-Meteo — jsonschema rules](https://apis.io/rules/open-meteo/open-meteo-jsonschema-spectral-rules/)
+- [Open-Meteo API Rules](https://apis.io/rules/open-meteo/open-meteo-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Open Meteo Domain Security](https://apis.io/security/open-meteo/open-meteo-domain-security/)
+- [Open-Meteo Domain Security](https://apis.io/security/open-meteo/open-meteo-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Open Meteo Plans Pricing](https://apis.io/plans/open-meteo/open-meteo-plans-pricing/)
+- [Open-Meteo Plans Pricing](https://apis.io/plans/open-meteo/open-meteo-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Open Meteo Rate Limits](https://apis.io/rate-limits/open-meteo/open-meteo-rate-limits/)
+- [Open-Meteo Rate Limits](https://apis.io/rate-limits/open-meteo/open-meteo-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Open Meteo Finops](https://apis.io/finops/open-meteo/open-meteo-finops/)
+- [Open-Meteo Finops](https://apis.io/finops/open-meteo/open-meteo-finops/)
 
 ## Where to find this API
 
@@ -176,22 +192,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://open-meteo.com/en/docs)
 - [Pricing](https://open-meteo.com/en/pricing)
 - [Blog](https://openmeteo.substack.com)
+- [Terms of service](https://open-meteo.com/en/terms)
 - [Status](https://status.open-meteo.com)
 
 ## API Evangelist rating
 
-**Kin Score 29.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 48.5 |
+| Contract quality | 52.8 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 17.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -214,8 +231,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/open-meteo/](https://apis.io/providers/open-meteo/).
 
