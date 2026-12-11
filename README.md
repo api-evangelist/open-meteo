@@ -74,7 +74,6 @@ Everything profiled for Open-Meteo is published on APIs.io rather than in this r
 
 ### APIs (11)
 
-- [Geocoding API](https://apis.io/apis/open-meteo/geocoding-api/) — Converts place names and city searches into geographic coordinates and returns metadata such as country, timezone, population, and elevation to facilitate…
 - [Open-Meteo Air Quality APIs API](https://apis.io/apis/open-meteo/open-meteo-air-quality-apis-api/) — The Air Quality APIs API from Open-Meteo — 1 operation(s) for air quality apis.
 - [Open-Meteo Climate Change APIs API](https://apis.io/apis/open-meteo/open-meteo-climate-change-apis-api/) — The Climate Change APIs API from Open-Meteo — 1 operation(s) for climate change apis.
 - [Open-Meteo Elevation API](https://apis.io/apis/open-meteo/open-meteo-elevation-api-api/) — The Elevation API API from Open-Meteo — 1 operation(s) for elevation api.
@@ -85,6 +84,7 @@ Everything profiled for Open-Meteo is published on APIs.io rather than in this r
 - [Open-Meteo Seasonal Forecast APIs API](https://apis.io/apis/open-meteo/open-meteo-seasonal-forecast-apis-api/) — The Seasonal Forecast APIs API from Open-Meteo — 1 operation(s) for seasonal forecast apis.
 - [Open-Meteo Weather Forecast APIs API](https://apis.io/apis/open-meteo/open-meteo-weather-forecast-apis-api/) — The Weather Forecast APIs API from Open-Meteo — 1 operation(s) for weather forecast apis.
 - [Open-Meteo Search API](https://apis.io/apis/open-meteo/open-meteo-search-api/) — The Search API from Open-Meteo, for search.
+- [Open-Meteo Get API](https://apis.io/apis/open-meteo/open-meteo-get-api/) — The Get API from Open-Meteo, for get.
 
 ### Published properties
 
@@ -96,12 +96,14 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Open-Meteo Agentic Access](https://apis.io/agentic-access/open-meteo/open-meteo-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (5)
 
 The data models the API reads and writes.
 
 - [Open-Meteo Air Quality Response](https://apis.io/schemas/open-meteo/open-meteo-air-quality-response/)
 - [Open-Meteo Error Response](https://apis.io/schemas/open-meteo/open-meteo-error-response/)
+- [Location](https://apis.io/schemas/open-meteo/open-meteo-location/)
+- [SearchResults](https://apis.io/schemas/open-meteo/open-meteo-search-results/)
 - [Open-Meteo Weather Response](https://apis.io/schemas/open-meteo/open-meteo-weather-response/)
 
 #### JSON-LD (1)
